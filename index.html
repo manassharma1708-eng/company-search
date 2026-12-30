@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company search</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Find the right company</h1>
+      <p>Search by registered name, old name or company number. Spelling does not need to be exact.</p>
+      <label class="sr" for="q">Company name or number</label>
+      <input id="q" type="search" maxlength="100" autocomplete="off" spellcheck="false" aria-describedby="limit" placeholder="e.g. Manthan Logistics, Everline, or U63241UP2023">
+      <p id="limit" class="hint" hidden>Showing results for the first 100 characters. Try the main words of the company name.</p>
+      <div class="chips" aria-label="Try an example search">
+        <span class="chips-label">Try:</span>
+        <button type="button" class="chip" data-query="manthan logo">manthan logo</button>
+        <button type="button" class="chip" data-query="everline foods">everline foods</button>
+        <button type="button" class="chip" data-query="kaveriya trading">kaveriya trading</button>
+        <button type="button" class="chip" data-query="u63241 up 2023">u63241 up 2023</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="filters">
+      <label>State <select id="state"></select></label>
+      <label>Status <select id="status"></select></label>
+      <button id="clear" type="button" hidden>Clear all</button>
+    </div>
+
+    <div class="bar">
+      <p id="count" role="status" aria-live="polite">Loading companies…</p>
+      <div class="actions">
+        <button id="share" type="button" class="secondary" hidden>Copy share link</button>
+        <button id="dl-filtered" type="button" class="secondary" hidden></button>
+        <button id="dl-all" type="button" class="secondary" disabled>Download CSV</button>
+      </div>
+    </div>
+
+    <noscript>
+      <p>Please enable JavaScript to search and filter the company list.</p>
+    </noscript>
+
+    <ul id="results"></ul>
+    <div id="empty" hidden></div>
+    <button id="more" type="button" hidden>Show more companies</button>
+  </main>
+
+  <footer class="wrap">Demonstration data. All 600 companies are made up. Press / to search, Esc to clear.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
