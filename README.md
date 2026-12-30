@@ -1,6 +1,6 @@
 # Company search
 
-Live demo: https://manassharma1708-eng.github.io/company-search/
+Live demo: [https://manassharma1708-eng.github.io/company-search/](https://company-search-chi-livid.vercel.app)
 
 Search across 600 made-up Indian company records (10 states, 4 statuses, 90 old names, and 132 names shared by 2–5 companies). Built for CAs, lawyers, and business owners to find the right entity despite spelling mistakes, missing punctuation, old names, or partial company numbers.
 
